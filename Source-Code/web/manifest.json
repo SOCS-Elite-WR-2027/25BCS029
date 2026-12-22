@@ -1,0 +1,12 @@
+{
+  "name": "ExamBuddy",
+  "short_name": "ExamBuddy",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F7FAF8",
+  "theme_color": "#2F6B4F",
+  "description": "ExamBuddy - Student exam preparation app",
+  "orientation": "portrait-primary",
+  "prefer_related_applications": false,
+  "icons": []
+}
